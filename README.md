@@ -86,7 +86,7 @@ Google определяет страну не только по IP. Адреса
 Нет. IPv6 WARP работает внутри туннеля. Если IPv6 у хостинга есть — скрипт попробует и его.
 
 **Это бесплатно?**
-Да, MIT. Если нужен готовый VPN, где Gemini уже работает, — [Revive VPN](https://getrevive.cc/?utm_source=github&utm_medium=readme&utm_campaign=gemini-fix): пробный период 10 дней.
+Да, MIT. Если нужен готовый VPN, где Gemini уже работает, — [Revive VPN](https://getrevive.cc/?utm_source=github&utm_medium=readme&utm_campaign=gemini-fix): Free.
 
 ## Безопасность
 
@@ -97,7 +97,6 @@ Google определяет страну не только по IP. Адреса
 
 - [warp-native](https://github.com/distillium/warp-native) — distillium, MIT
 - [vps-psiphon](https://github.com/Chara-Freedom/vps-psiphon) — Chara Freedom, MIT (и алгоритм проверки Gemini)
-- Список доменов — [gemini-fix](https://github.com/RustForNew/gemini-fix) (MIT) и v2fly `google-deepmind`
 
 ---
 

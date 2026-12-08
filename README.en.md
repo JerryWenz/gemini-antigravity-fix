@@ -86,7 +86,7 @@ Yes. The list covers Antigravity domains (`antigravity.google`, `antigravity-pa.
 No. WARP IPv6 works inside the tunnel. If your host does provide IPv6, the script tries it too.
 
 **Is it free?**
-Yes, MIT. Want a ready VPN where Gemini already works? [Revive VPN](https://getrevive.cc/?utm_source=github&utm_medium=readme&utm_campaign=gemini-fix) — 10-day free trial.
+Yes, MIT. Want a ready VPN where Gemini already works? [Revive VPN](https://getrevive.cc/?utm_source=github&utm_medium=readme&utm_campaign=gemini-fix) — free trial.
 
 ## Security
 
@@ -97,11 +97,10 @@ Yes, MIT. Want a ready VPN where Gemini already works? [Revive VPN](https://getr
 
 - [warp-native](https://github.com/distillium/warp-native) — distillium, MIT
 - [vps-psiphon](https://github.com/Chara-Freedom/vps-psiphon) — Chara Freedom, MIT (and the Gemini check algorithm)
-- Domain list — [gemini-fix](https://github.com/RustForNew/gemini-fix) (MIT) and v2fly `google-deepmind`
 
 ---
 
-**[Revive Network](https://getrevive.cc/?utm_source=github&utm_medium=readme&utm_campaign=gemini-fix)** · [getrevive.cc](https://getrevive.cc/?utm_source=github&utm_medium=readme&utm_campaign=gemini-fix) — VPN with servers in 7 countries, dedicated LTE servers and a 10-day free trial. Telegram: [@revivevpn](https://t.me/revivevpn).
+**[Revive Network](https://getrevive.cc/?utm_source=github&utm_medium=readme&utm_campaign=gemini-fix)** · [getrevive.cc](https://getrevive.cc/?utm_source=github&utm_medium=readme&utm_campaign=gemini-fix) — VPN with servers in 7 countries, dedicated LTE servers  free trial. Telegram: [@revivevpn](https://t.me/revivevpn).
 
 MIT License.
 

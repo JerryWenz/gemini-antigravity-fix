@@ -100,7 +100,7 @@ Google определяет страну не только по IP. Адреса
 
 ---
 
-**[Revive Network](https://getrevive.cc/?utm_source=github&utm_medium=readme&utm_campaign=gemini-fix)** · [getrevive.cc](https://getrevive.cc/?utm_source=github&utm_medium=readme&utm_campaign=gemini-fix) — VPN с серверами в 7 странах, отдельными LTE-серверами и пробным периодом 10 дней. Telegram: [@revivevpn](https://t.me/revivevpn).
+**[Revive Network](https://getrevive.cc/?utm_source=github&utm_medium=readme&utm_campaign=gemini-fix)** · [getrevive.cc](https://getrevive.cc/?utm_source=github&utm_medium=readme&utm_campaign=gemini-fix) — VPN с серверами в 7 странах, отдельными LTE-серверами и бесплатными серверами. Telegram: [@revivevpn](https://t.me/revivevpn).
 
 Лицензия MIT.
 
